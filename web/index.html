@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoreo Web - Sistema Activo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 600px;
+            margin: auto;
+        }
+        .status {
+            font-size: 48px;
+            margin: 20px 0;
+        }
+        .online {
+            color: #4ade80;
+        }
+        .timestamp {
+            font-size: 14px;
+            margin-top: 30px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📡 Sistema de Monitoreo</h1>
+        <div class="status online">
+            ✅ SISTEMA OPERATIVO
+        </div>
+        <p>El sistema de monitoreo está activo y verificando el estado de esta página constantemente.</p>
+        <p>Ante cualquier fallo, se enviará una notificación por correo.</p>
+        <div class="timestamp" id="timestamp"></div>
+    </div>
+    <script>
+        document.getElementById('timestamp').innerHTML = `Última verificación: ${new Date().toLocaleString()}`;
+        setInterval(() => {
+            document.getElementById('timestamp').innerHTML = `Última verificación: ${new Date().toLocaleString()}`;
+        }, 60000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+requests==2.31.0
+python-dotenv==1.0.0
+smtplib==0.0.1
+email-validator==2.1.0
+pytest==7.4.3
+pytest-cov==4.1.0
+schedule==1.2.0

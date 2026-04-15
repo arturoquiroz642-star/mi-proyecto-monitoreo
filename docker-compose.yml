@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  monitor:
+    build: .
+    environment:
+      - GMAIL_USER=${arturoquiroz642@gmail.com}
+      - GMAIL_PASSWORD=${aagdytzvnggaxgnp}
+      - NOTIFICATION_EMAIL=${NOTIFICATION_EMAIL}
+      - MONITOR_URL=${MONITOR_URL}
+    restart: unless-stopped
